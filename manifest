@@ -331,4 +331,4 @@ src.repo=https://github.com/genepattern/tfsites.AnnotateAndVisualizeInSilicoSNVA
 taskDoc=
 taskType=Transcription factor analysis
 userid=ted
-version=Updated docker image. Changed parameter descriptions for affinity.optimization.threshold and affinit.reduction.threshold.
+version=Updated to tfsites docker container v20.1. PWM minimum score default changed to 0.8.
